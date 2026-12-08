@@ -6,7 +6,6 @@
 html,body{margin:0;height:100%;background:#000}
 .yv,.yv *{box-sizing:border-box}
 .yv{position:relative;width:100%;height:100%;overflow:hidden;background:#000;font-family:system-ui,-apple-system,Arial,sans-serif;text-align:left}
-.yv p,.yv span,.yv div{margin:0;padding:0}
 .yv img{max-width:none;border:0;margin:0;padding:0}
 .yv-bg{position:absolute;top:-6px;right:-6px;bottom:-6px;left:-6px;background-size:cover;background-position:center;opacity:0;transition:opacity .9s,filter .9s}
 .yv-bg::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:var(--t,transparent)}
@@ -14,17 +13,17 @@ html,body{margin:0;height:100%;background:#000}
 .yv-r{position:absolute;bottom:0;left:50%;height:96%;width:auto;transform:translateX(-50%) scale(.985);opacity:0;transition:opacity .6s,transform .6s;filter:drop-shadow(0 0 18px rgba(0,0,0,.5))}
 .yv-r.on{opacity:1;transform:translateX(-50%) scale(1)}
 .yv-fin{position:absolute;top:10px;right:10px;font-size:12px;background:rgba(0,0,0,.55);color:#fff;padding:4px 10px;border-radius:10px}
-.yv-bx{position:absolute;left:50%;transform:translateX(-50%);width:calc(100% - 20px);max-width:780px;bottom:10px;padding:20px 18px 12px;border-radius:12px;border:1px solid var(--ac);background:var(--bb);color:#fff;cursor:pointer;transition:background .6s,border-color .6s}
+.yv-bx{position:absolute;left:50%;transform:translateX(-50%);width:calc(100% - 20px);max-width:780px;bottom:12px;padding:22px 24px 14px;border-radius:12px;border:1px solid var(--ac);background:var(--bb);color:#fff;cursor:pointer;transition:background .6s,border-color .6s}
 .yv-bx:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .yv-nm{position:absolute;top:-13px;left:16px;background:var(--ac);color:#150a0e;font:600 13px Georgia,serif;padding:3px 12px;border-radius:10px;transition:background .6s}
-.yv-tx{font-size:15px;line-height:1.6;min-height:48px;color:#fff}
+.yv-tx{margin:0;font-size:16px;line-height:1.6;min-height:52px;color:#fff}
 .yv-ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.yv-ch p{font-size:13px;opacity:.8;width:100%;color:#fff}
+.yv-ch p{margin:0;font-size:13px;opacity:.8;width:100%;color:#fff}
 .yv-ch button{flex:1 1 240px;background:transparent;border:1px solid var(--ac);color:#fff;padding:9px 12px;border-radius:8px;text-align:left;font:inherit;font-size:14px;cursor:pointer;margin:0}
 .yv-ch button:hover,.yv-ch button:focus-visible{background:var(--ac);color:#150a0e}
-.yv-ht{margin-top:4px;text-align:right;font-size:12px;opacity:.7;visibility:hidden;animation:yvb 1.2s infinite;color:#fff}
+.yv-ht{margin:6px 0 0;text-align:right;font-size:12px;opacity:.7;visibility:hidden;animation:yvb 1.2s infinite;color:#fff}
 @keyframes yvb{50%{transform:translateY(3px)}}
-@media (max-width:640px){.yv-r{height:88%}}
+@media (max-width:640px){.yv-r{height:88%}.yv-bx{padding:20px 16px 12px}.yv-tx{font-size:14px;min-height:60px}}
 @media (prefers-reduced-motion:reduce){.yv-ht{animation:none}.yv-bg,.yv-rd,.yv-r{transition:none}}
 </style></head><body>
 <div class="yv" id="yv"><div class="yv-bg" id="yv-b0"></div><div class="yv-bg" id="yv-b1"></div><div class="yv-rd"><img class="yv-r" id="yv-rf" alt="Yuna, de face"><img class="yv-r" id="yv-rs" alt="Yuna, regard de côté"></div><span class="yv-fin" id="yv-fin">Fins : 0/4</span><div class="yv-bx" id="yv-bx" tabindex="0" role="button" aria-label="Continuer"><span class="yv-nm" id="yv-nm">Yuna</span><p class="yv-tx" id="yv-tx"></p><div class="yv-ch" id="yv-ch"></div><p class="yv-ht" id="yv-ht">▾ Clique pour continuer</p></div></div>
